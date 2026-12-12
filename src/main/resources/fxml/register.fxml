@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox alignment="CENTER" spacing="14" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="com.flightmonitor.controller.RegisterController"
+      styleClass="auth-pane">
+    <padding><Insets top="40" bottom="40" left="40" right="40"/></padding>
+
+    <Label text="Create an Account" styleClass="auth-title"/>
+
+    <VBox spacing="8" maxWidth="280">
+        <TextField fx:id="usernameField" promptText="Username"/>
+        <PasswordField fx:id="passwordField" promptText="Password"/>
+        <PasswordField fx:id="confirmPasswordField" promptText="Confirm password"/>
+    </VBox>
+
+    <Button text="Register" onAction="#onRegister" styleClass="primary-button"/>
+    <Label fx:id="errorLabel" styleClass="error-label"/>
+
+    <Hyperlink text="Back to login" onAction="#onBackToLogin"/>
+</VBox>

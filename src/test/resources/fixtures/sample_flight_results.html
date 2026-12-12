@@ -1,0 +1,45 @@
+<html>
+<head><title>Sample Flight Results</title></head>
+<body>
+<div class="flight-results">
+
+  <div class="flight-card">
+    <span class="airline-name">Biman Bangladesh Airlines</span>
+    <span class="flight-number">BG147</span>
+    <span class="origin">DAC</span>
+    <span class="destination">DXB</span>
+    <span class="departure-time">2026-10-15T08:30:00</span>
+    <span class="arrival-time">2026-10-15T12:45:00</span>
+    <span class="duration-minutes">255</span>
+    <span class="stops">0</span>
+    <span class="price" data-currency="USD">420.50</span>
+  </div>
+
+  <div class="flight-card">
+    <span class="airline-name">Emirates</span>
+    <span class="flight-number">EK586</span>
+    <span class="origin">DAC</span>
+    <span class="destination">DXB</span>
+    <span class="departure-time">2026-10-15T14:00:00</span>
+    <span class="arrival-time">2026-10-15T18:00:00</span>
+    <span class="duration-minutes">240</span>
+    <span class="stops">0</span>
+    <span class="price" data-currency="USD">$1,510.00</span>
+  </div>
+
+  <!-- Intentionally malformed: no price element at all, to test that the
+       scraper skips one bad card instead of failing the whole search. -->
+  <div class="flight-card">
+    <span class="airline-name">flydubai</span>
+    <span class="flight-number">FZ556</span>
+    <span class="origin">DAC</span>
+    <span class="destination">DXB</span>
+    <span class="departure-time">2026-10-15T22:00:00</span>
+    <span class="arrival-time">2026-10-16T02:20:00</span>
+    <span class="duration-minutes">260</span>
+    <span class="stops">1</span>
+  </div>
+
+</div>
+</body>
+</html>

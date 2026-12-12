@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="14" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.flightmonitor.controller.MonitoringController">
+    <padding><Insets top="24" bottom="24" left="24" right="24"/></padding>
+
+    <Label text="Monitored Flights" styleClass="page-title"/>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <Button text="Refresh Selected Price" onAction="#onRefreshSelectedPrice" styleClass="primary-button"/>
+        <Button text="Remove Selected" onAction="#onRemoveSelected"/>
+        <Label fx:id="statusLabel" styleClass="status-label"/>
+    </HBox>
+
+    <ListView fx:id="monitoredList" VBox.vgrow="ALWAYS"/>
+</VBox>

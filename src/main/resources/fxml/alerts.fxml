@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="14" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.flightmonitor.controller.AlertController">
+    <padding><Insets top="24" bottom="24" left="24" right="24"/></padding>
+
+    <Label text="Price Alerts" styleClass="page-title"/>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <ComboBox fx:id="flightSelector" promptText="Select a monitored flight" prefWidth="240"/>
+        <TextField fx:id="targetPriceField" promptText="Notify me below $" prefWidth="140"/>
+        <Button text="Create Alert" onAction="#onCreateAlert" styleClass="primary-button"/>
+    </HBox>
+    <Label fx:id="statusLabel" styleClass="status-label"/>
+
+    <Label text="Active Alerts" styleClass="section-title"/>
+    <ListView fx:id="alertsList" VBox.vgrow="ALWAYS"/>
+</VBox>

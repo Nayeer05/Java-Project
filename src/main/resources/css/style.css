@@ -1,0 +1,125 @@
+/* Flight Ticket Fare Monitor - stylesheet */
+
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f4f6f8;
+}
+
+/* ---------- Auth screens (Login / Register) ---------- */
+.auth-pane {
+    -fx-background-color: #ffffff;
+}
+.auth-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+}
+.auth-subtitle {
+    -fx-text-fill: #6b7280;
+}
+.error-label {
+    -fx-text-fill: #dc2626;
+    -fx-font-size: 12px;
+}
+
+/* ---------- Sidebar ---------- */
+.sidebar {
+    -fx-background-color: #1f2937;
+}
+.sidebar-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 16 4;
+}
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #d1d5db;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 10 12;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+}
+.nav-button:hover {
+    -fx-background-color: #374151;
+    -fx-text-fill: #ffffff;
+}
+.nav-button-logout {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f87171;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 10 12;
+    -fx-cursor: hand;
+}
+.nav-button-logout:hover {
+    -fx-background-color: #7f1d1d;
+    -fx-text-fill: #ffffff;
+}
+
+/* ---------- Content area ---------- */
+.content-area {
+    -fx-background-color: #f4f6f8;
+}
+.page-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #111827;
+}
+.section-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #374151;
+}
+.status-label {
+    -fx-text-fill: #6b7280;
+}
+
+/* ---------- Cards ---------- */
+.stat-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-padding: 14;
+    -fx-spacing: 4;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 6, 0, 0, 2);
+}
+.stat-label {
+    -fx-text-fill: #6b7280;
+    -fx-font-size: 12px;
+}
+.stat-value {
+    -fx-text-fill: #111827;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+/* ---------- Buttons ---------- */
+.primary-button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+}
+.primary-button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.danger-button {
+    -fx-background-color: #fee2e2;
+    -fx-text-fill: #b91c1c;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+}
+.danger-button:hover {
+    -fx-background-color: #fecaca;
+}
+
+/* ---------- Tables / Lists ---------- */
+.table-view, .list-view {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 6;
+}

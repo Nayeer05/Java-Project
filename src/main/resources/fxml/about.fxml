@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="10" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.flightmonitor.controller.AboutController">
+    <padding><Insets top="24" bottom="24" left="24" right="24"/></padding>
+
+    <Label text="About" styleClass="page-title"/>
+    <Label text="Flight Ticket Fare Monitor" style="-fx-font-weight: bold;"/>
+    <Label text="A CSE course project demonstrating Java OOP, JDBC/SQLite, Jsoup web scraping,"/>
+    <Label text="multithreading, and JavaFX GUI programming."/>
+    <Label text="Version 1.0.0"/>
+
+    <Separator/>
+
+    <Label text="Account Settings" styleClass="section-title"/>
+    <Button text="Delete My Account" onAction="#onDeleteAccount" styleClass="danger-button" maxWidth="220"/>
+    <Label fx:id="statusLabel" styleClass="error-label"/>
+</VBox>

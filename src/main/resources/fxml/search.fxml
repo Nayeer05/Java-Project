@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="14" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.flightmonitor.controller.SearchController">
+    <padding><Insets top="24" bottom="24" left="24" right="24"/></padding>
+
+    <Label text="Flight Search" styleClass="page-title"/>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <TextField fx:id="originField" promptText="Origin (e.g. DAC)" prefWidth="120"/>
+        <TextField fx:id="destinationField" promptText="Destination (e.g. DXB)" prefWidth="120"/>
+        <DatePicker fx:id="travelDatePicker" promptText="Travel date"/>
+        <Button text="Search" onAction="#onSearch" styleClass="primary-button"/>
+        <Label fx:id="statusLabel" styleClass="status-label"/>
+    </HBox>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <Label text="Sort:"/>
+        <Button text="Price" onAction="#onSortByPrice"/>
+        <Button text="Duration" onAction="#onSortByDuration"/>
+        <Button text="Departure" onAction="#onSortByDeparture"/>
+        <Separator orientation="VERTICAL"/>
+        <Label text="Filter:"/>
+        <TextField fx:id="airlineFilterField" promptText="Airline" prefWidth="120"/>
+        <TextField fx:id="maxPriceFilterField" promptText="Max price" prefWidth="90"/>
+        <Button text="Apply" onAction="#onApplyFilters"/>
+        <Separator orientation="VERTICAL"/>
+        <Button text="Monitor Fare" onAction="#onMonitorSelected" styleClass="primary-button"/>
+    </HBox>
+
+    <TableView fx:id="resultsTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="airlineColumn" text="Airline" prefWidth="160"/>
+            <TableColumn fx:id="flightNumberColumn" text="Flight" prefWidth="80"/>
+            <TableColumn fx:id="departureColumn" text="Departure" prefWidth="140"/>
+            <TableColumn fx:id="arrivalColumn" text="Arrival" prefWidth="140"/>
+            <TableColumn fx:id="durationColumn" text="Duration" prefWidth="90"/>
+            <TableColumn fx:id="stopsColumn" text="Stops" prefWidth="60"/>
+            <TableColumn fx:id="priceColumn" text="Price" prefWidth="90"/>
+        </columns>
+    </TableView>
+</VBox>

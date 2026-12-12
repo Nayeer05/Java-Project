@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="18" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.flightmonitor.controller.DashboardController">
+    <padding><Insets top="24" bottom="24" left="24" right="24"/></padding>
+
+    <Label text="Dashboard" styleClass="page-title"/>
+
+    <HBox spacing="16">
+        <VBox styleClass="stat-card" HBox.hgrow="ALWAYS">
+            <Label text="Monitored Flights" styleClass="stat-label"/>
+            <Label fx:id="monitoredCountLabel" styleClass="stat-value"/>
+        </VBox>
+        <VBox styleClass="stat-card" HBox.hgrow="ALWAYS">
+            <Label text="Active Alerts" styleClass="stat-label"/>
+            <Label fx:id="activeAlertsLabel" styleClass="stat-value"/>
+        </VBox>
+        <VBox styleClass="stat-card" HBox.hgrow="ALWAYS">
+            <Label text="Best Monitored Price" styleClass="stat-label"/>
+            <Label fx:id="bestPriceLabel" styleClass="stat-value"/>
+        </VBox>
+    </HBox>
+
+    <HBox spacing="16" VBox.vgrow="ALWAYS">
+        <VBox spacing="8" HBox.hgrow="ALWAYS">
+            <Label text="Recent Searches" styleClass="section-title"/>
+            <ListView fx:id="recentSearchesList" VBox.vgrow="ALWAYS"/>
+        </VBox>
+        <VBox spacing="8" HBox.hgrow="ALWAYS">
+            <Label text="Monitored Flights" styleClass="section-title"/>
+            <ListView fx:id="recentFlightsList" VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </HBox>
+</VBox>

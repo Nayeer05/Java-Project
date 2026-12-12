@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="14" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.flightmonitor.controller.HistoryController">
+    <padding><Insets top="24" bottom="24" left="24" right="24"/></padding>
+
+    <Label text="Fare History" styleClass="page-title"/>
+
+    <ComboBox fx:id="flightSelector" onAction="#onFlightSelected" promptText="Select a monitored flight" prefWidth="260"/>
+
+    <HBox spacing="16">
+        <VBox styleClass="stat-card" HBox.hgrow="ALWAYS">
+            <Label text="Current" styleClass="stat-label"/>
+            <Label fx:id="currentLabel" styleClass="stat-value"/>
+        </VBox>
+        <VBox styleClass="stat-card" HBox.hgrow="ALWAYS">
+            <Label text="Lowest" styleClass="stat-label"/>
+            <Label fx:id="lowestLabel" styleClass="stat-value"/>
+        </VBox>
+        <VBox styleClass="stat-card" HBox.hgrow="ALWAYS">
+            <Label text="Highest" styleClass="stat-label"/>
+            <Label fx:id="highestLabel" styleClass="stat-value"/>
+        </VBox>
+        <VBox styleClass="stat-card" HBox.hgrow="ALWAYS">
+            <Label text="Average" styleClass="stat-label"/>
+            <Label fx:id="averageLabel" styleClass="stat-value"/>
+        </VBox>
+        <VBox styleClass="stat-card" HBox.hgrow="ALWAYS">
+            <Label text="Change" styleClass="stat-label"/>
+            <Label fx:id="changeLabel" styleClass="stat-value"/>
+        </VBox>
+    </HBox>
+
+    <LineChart fx:id="priceChart" VBox.vgrow="ALWAYS">
+        <xAxis><CategoryAxis label="Date"/></xAxis>
+        <yAxis><NumberAxis label="Price"/></yAxis>
+    </LineChart>
+</VBox>

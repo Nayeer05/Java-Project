@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.flightmonitor.controller.MainLayoutController">
+    <left>
+        <VBox spacing="4" styleClass="sidebar" prefWidth="200">
+            <padding><Insets top="20" bottom="20" left="12" right="12"/></padding>
+            <Label text="Fare Monitor" styleClass="sidebar-title"/>
+            <Button text="Dashboard" onAction="#showDashboard" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button text="Flight Search" onAction="#showSearch" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button text="Monitored Flights" onAction="#showMonitoring" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button text="Fare History" onAction="#showHistory" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button text="Price Alerts" onAction="#showAlerts" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button text="About" onAction="#showAbout" styleClass="nav-button" maxWidth="Infinity"/>
+            <Region VBox.vgrow="ALWAYS"/>
+            <Button text="Logout" onAction="#onLogout" styleClass="nav-button-logout" maxWidth="Infinity"/>
+        </VBox>
+    </left>
+    <center>
+        <StackPane fx:id="contentArea" styleClass="content-area"/>
+    </center>
+</BorderPane>
